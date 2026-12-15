@@ -57,7 +57,7 @@ Frontend developer😎
 <!--평가-->
 ## My Stats
 
-[![GitHub stats](https://github-stats-extended.vercel.app/api?theme=dracula&username=ohofront&v=1)](https://github.com/ohofront)
+[![GitHub stats](https://github-stats-extended.vercel.app/api?theme=dracula&username=ohofront&count_private=true&v=2)](https://github.com/ohofront)
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=youngho7482)](https://solved.ac/profile/youngho7482)
 
 </div>
