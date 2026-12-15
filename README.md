@@ -48,6 +48,7 @@ Frontend developer😎
 <!--오픈소스 기여-->
 ## Open Source
 
+- **AutoRAG** (`2026.12`, `Marker-Inc-Korea/AutoRAG`) — Chromium 브라우저 북마크 데이터소스(`datasource`) 기능 추가 ([PR #2382](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2382))
 - **AutoRAG** (`2026.11`, `Marker-Inc-Korea/AutoRAG`) — Mirror 동기화 및 Stale 진단 로직에서 Office 임시 잠금 파일(`~$*`) 오탐 및 `source-read-failed` 오분류 버그 수정 ([PR #2230](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2230))
 
 <br/>
